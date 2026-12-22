@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-rollback-old
+.env
+.env.*
+!.env.example
+.DS_Store
+*.zip
+

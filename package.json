@@ -1,0 +1,26 @@
+{
+  "name": "dumbbel-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/sync-icons.mjs && vite",
+    "build": "node scripts/sync-icons.mjs && vite build",
+    "preview": "vite preview",
+    "icons": "node scripts/sync-icons.mjs"
+  },
+  "dependencies": {
+    "firebase": "^10.14.1",
+    "html5-qrcode": "2.3.8",
+    "leaflet": "^1.9.4",
+    "qrcode.react": "^4.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-static": "^0.469.0",
+    "vite": "^5.4.11"
+  }
+}
